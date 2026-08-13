@@ -1,0 +1,29 @@
+- generic [ref=f15e4]:
+  - generic [ref=f15e5]:
+    - heading "마이" [level=1] [ref=f15e6]
+    - generic [ref=f15e7]:
+      - generic [ref=f15e8]: 🙂
+      - generic [ref=f15e9]:
+        - paragraph [ref=f15e10]: 건강한 사용자님
+        - paragraph [ref=f15e11]: Welli와 함께한 지 12일째
+    - generic [ref=f15e12]:
+      - button "📅 내 기록 히스토리" [ref=f15e13]:
+        - generic [ref=f15e14]: 📅
+        - generic [ref=f15e15]: 내 기록 히스토리
+      - button "🎯 목표 설정" [ref=f15e18]:
+        - generic [ref=f15e19]: 🎯
+        - generic [ref=f15e20]: 목표 설정
+      - button "🔔 알림 설정" [ref=f15e23]:
+        - generic [ref=f15e24]: 🔔
+        - generic [ref=f15e25]: 알림 설정
+      - button "⚙️ 앱 설정" [ref=f15e28]:
+        - generic [ref=f15e29]: ⚙️
+        - generic [ref=f15e30]: 앱 설정
+  - navigation [ref=f15e33]:
+    - generic [ref=f15e34]:
+      - link "홈" [ref=f15e35] [cursor=pointer]:
+        - /url: /
+      - link "AI 분석" [ref=f15e38] [cursor=pointer]:
+        - /url: /analysis
+      - link "마이" [ref=f15e43] [cursor=pointer]:
+        - /url: /my

@@ -1,0 +1,37 @@
+- generic [ref=f11e4]:
+  - banner [ref=f11e5]:
+    - button "뒤로 가기" [ref=f11e6]
+    - heading "수면 기록" [level=1] [ref=f11e9]
+  - generic [ref=f11e11]:
+    - generic [ref=f11e12]: 8월 10일 · 오늘
+    - heading "어젯밤 수면을 기록해요" [level=1] [ref=f11e15]
+    - button "🌙 잠든 시간 오후 11:30" [ref=f11e16]:
+      - generic [ref=f11e17]:
+        - generic [ref=f11e18]: 🌙
+        - generic [ref=f11e19]:
+          - paragraph [ref=f11e20]: 잠든 시간
+          - paragraph [ref=f11e21]: 오후 11:30
+    - button "☀️ 일어난 시간 오전 07:30" [ref=f11e24]:
+      - generic [ref=f11e25]:
+        - generic [ref=f11e26]: ☀️
+        - generic [ref=f11e27]:
+          - paragraph [ref=f11e28]: 일어난 시간
+          - paragraph [ref=f11e29]: 오전 07:30
+    - generic [ref=f11e32]:
+      - paragraph [ref=f11e33]: 총 수면
+      - paragraph [ref=f11e34]: 8시간 00분
+    - heading "수면의 질은 어땠나요?" [level=2] [ref=f11e35]
+    - generic [ref=f11e36]:
+      - button "😞 나쁨" [ref=f11e37]:
+        - generic [ref=f11e38]: 😞
+        - text: 나쁨
+      - button "😐 보통" [ref=f11e39]:
+        - generic [ref=f11e40]: 😐
+        - text: 보통
+      - button "🙂 좋음" [ref=f11e41]:
+        - generic [ref=f11e42]: 🙂
+        - text: 좋음
+      - button "😄 매우 좋음" [ref=f11e43]:
+        - generic [ref=f11e44]: 😄
+        - text: 매우 좋음
+    - button "수면 기록 저장" [ref=f11e45]

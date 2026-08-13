@@ -1,0 +1,47 @@
+- generic [ref=f3e4]:
+  - generic [ref=f3e5]:
+    - generic [ref=f3e6]:
+      - generic [ref=f3e7]:
+        - paragraph [ref=f3e8]: 8월 10일 · 오늘
+        - heading "안녕하세요 👋" [level=1] [ref=f3e9]
+      - generic [ref=f3e10]: W
+    - button "🧭 AI 종합 건강 점수 82 / 100" [ref=f3e11]:
+      - generic [ref=f3e12]: 🧭
+      - generic [ref=f3e13]:
+        - paragraph [ref=f3e14]: AI 종합 건강 점수
+        - paragraph [ref=f3e15]: 82 / 100
+    - heading "오늘의 기록" [level=2] [ref=f3e18]
+    - generic [ref=f3e19]:
+      - button "💧 물 섭취 1,500ml 목표 2,000ml" [ref=f3e21]:
+        - generic [ref=f3e22]: 💧
+        - paragraph [ref=f3e23]: 물 섭취
+        - paragraph [ref=f3e24]: 1,500ml
+        - paragraph [ref=f3e25]: 목표 2,000ml
+      - button "🍽️ 식사 기록 1식 기록 사진으로 분석하기" [ref=f3e27]:
+        - generic [ref=f3e28]: 🍽️
+        - paragraph [ref=f3e29]: 식사 기록
+        - paragraph [ref=f3e30]: 1식 기록
+        - paragraph [ref=f3e31]: 사진으로 분석하기
+      - button "🏃 운동 기록 45분 약 320kcal" [ref=f3e33]:
+        - generic [ref=f3e34]: 🏃
+        - paragraph [ref=f3e35]: 운동 기록
+        - paragraph [ref=f3e36]: 45분
+        - paragraph [ref=f3e37]: 약 320kcal
+      - button "🌙 수면 기록 8시간 00분 23:30 ~ 07:30" [ref=f3e39]:
+        - generic [ref=f3e40]: 🌙
+        - paragraph [ref=f3e41]: 수면 기록
+        - paragraph [ref=f3e42]: 8시간 00분
+        - paragraph [ref=f3e43]: 23:30 ~ 07:30
+      - button "✨ 피부 상태 오늘 기록됨 AI 분석 완료" [ref=f3e45]:
+        - generic [ref=f3e46]: ✨
+        - paragraph [ref=f3e47]: 피부 상태
+        - paragraph [ref=f3e48]: 오늘 기록됨
+        - paragraph [ref=f3e49]: AI 분석 완료
+  - navigation [ref=f3e50]:
+    - generic [ref=f3e51]:
+      - link "홈" [ref=f3e52] [cursor=pointer]:
+        - /url: /
+      - link "AI 분석" [ref=f3e55] [cursor=pointer]:
+        - /url: /analysis
+      - link "마이" [ref=f3e60] [cursor=pointer]:
+        - /url: /my

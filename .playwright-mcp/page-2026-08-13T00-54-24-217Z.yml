@@ -1,0 +1,32 @@
+- generic [ref=f23e4]:
+  - banner [ref=f23e5]:
+    - button "뒤로 가기" [ref=f23e6]
+    - heading "물 섭취 기록" [level=1] [ref=f23e9]
+  - generic [ref=f23e11]:
+    - generic [ref=f23e12]: 8월 13일 · 오늘
+    - generic [ref=f23e16]:
+      - paragraph [ref=f23e17]: 0 ml
+      - paragraph [ref=f23e18]: / 2,000ml
+    - generic [ref=f23e26]:
+      - generic [ref=f23e27]: 2,000ml
+      - generic [ref=f23e28]: 1,500ml
+      - generic [ref=f23e29]: 1,000ml
+      - generic [ref=f23e30]: 500ml
+      - generic [ref=f23e31]: 0ml
+    - heading "빠르게 추가" [level=2] [ref=f23e32]
+    - generic [ref=f23e33]:
+      - generic [ref=f23e34]:
+        - generic [ref=f23e35]: 🥤
+        - paragraph [ref=f23e36]: 물 반 컵
+        - paragraph [ref=f23e37]: 100ml
+        - button "물 반 컵 추가" [ref=f23e38]
+      - generic [ref=f23e41]:
+        - generic [ref=f23e42]: 🧊
+        - paragraph [ref=f23e43]: 물 한 컵
+        - paragraph [ref=f23e44]: 250ml
+        - button "물 한 컵 추가" [ref=f23e45]
+      - generic [ref=f23e48]:
+        - generic [ref=f23e49]: 🧴
+        - paragraph [ref=f23e50]: 생수 한 병
+        - paragraph [ref=f23e51]: 500ml
+        - button "생수 한 병 추가" [ref=f23e52]

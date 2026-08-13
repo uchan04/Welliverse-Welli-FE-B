@@ -1,0 +1,47 @@
+- generic [ref=f26e337]:
+  - generic [ref=f26e338]:
+    - generic [ref=f26e339]:
+      - generic [ref=f26e340]:
+        - paragraph [ref=f26e341]: 8월 13일 · 오늘
+        - heading "안녕하세요 👋" [level=1] [ref=f26e342]
+      - generic [ref=f26e343]: W
+    - button "🧭 AI 종합 건강 점수 51 / 100" [ref=f26e344]:
+      - generic [ref=f26e345]: 🧭
+      - generic [ref=f26e346]:
+        - paragraph [ref=f26e347]: AI 종합 건강 점수
+        - paragraph [ref=f26e348]: 51 / 100
+    - heading "오늘의 기록" [level=2] [ref=f26e351]
+    - generic [ref=f26e352]:
+      - button "💧 물 섭취 500ml 목표 2,000ml" [ref=f26e354]:
+        - generic [ref=f26e355]: 💧
+        - paragraph [ref=f26e356]: 물 섭취
+        - paragraph [ref=f26e357]: 500ml
+        - paragraph [ref=f26e358]: 목표 2,000ml
+      - button "🍽️ 식사 기록 아직 기록 없음 사진으로 분석하기" [ref=f26e360]:
+        - generic [ref=f26e361]: 🍽️
+        - paragraph [ref=f26e362]: 식사 기록
+        - paragraph [ref=f26e363]: 아직 기록 없음
+        - paragraph [ref=f26e364]: 사진으로 분석하기
+      - button "🏃 운동 기록 45분 약 320kcal" [ref=f26e366]:
+        - generic [ref=f26e367]: 🏃
+        - paragraph [ref=f26e368]: 운동 기록
+        - paragraph [ref=f26e369]: 45분
+        - paragraph [ref=f26e370]: 약 320kcal
+      - button "🌙 수면 기록 8시간 00분 오후 11:30 ~ 오전 07:30" [ref=f26e372]:
+        - generic [ref=f26e373]: 🌙
+        - paragraph [ref=f26e374]: 수면 기록
+        - paragraph [ref=f26e375]: 8시간 00분
+        - paragraph [ref=f26e376]: 오후 11:30 ~ 오전 07:30
+      - button "✨ 피부 상태 아직 기록 없음 사진을 찍어보세요" [ref=f26e378]:
+        - generic [ref=f26e379]: ✨
+        - paragraph [ref=f26e380]: 피부 상태
+        - paragraph [ref=f26e381]: 아직 기록 없음
+        - paragraph [ref=f26e382]: 사진을 찍어보세요
+  - navigation [ref=f26e383]:
+    - generic [ref=f26e384]:
+      - link "홈" [ref=f26e385] [cursor=pointer]:
+        - /url: /
+      - link "AI 분석" [ref=f26e388] [cursor=pointer]:
+        - /url: /analysis
+      - link "마이" [ref=f26e393] [cursor=pointer]:
+        - /url: /my

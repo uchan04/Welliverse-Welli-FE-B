@@ -1,0 +1,15 @@
+- generic [ref=f6e4]:
+  - banner [ref=f6e5]:
+    - button "뒤로 가기" [ref=f6e6]
+    - heading "피부 상태 기록" [level=1] [ref=f6e9]
+  - generic [ref=f6e11]:
+    - generic [ref=f6e12]: 8월 10일 · 오늘
+    - generic [ref=f6e15]:
+      - generic [ref=f6e16]: 🧑‍⚕️
+      - button "사진 찍고 AI 분석하기" [ref=f6e18]
+      - heading "최근 기록 사진" [level=2] [ref=f6e22]
+      - generic [ref=f6e23]:
+        - generic [ref=f6e24]: 🧴
+        - generic [ref=f6e25]: 🌿
+        - generic [ref=f6e26]: 🧑‍⚕️
+        - generic [ref=f6e27]: 💆

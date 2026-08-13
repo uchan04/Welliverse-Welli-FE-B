@@ -1,0 +1,23 @@
+- generic [ref=f16e4]:
+  - generic [ref=f16e5]:
+    - heading "AI 건강 분석" [level=1] [ref=f16e6]
+    - generic [ref=f16e7]:
+      - paragraph [ref=f16e8]: 종합 점수
+      - paragraph [ref=f16e9]: 82 / 100
+      - paragraph [ref=f16e10]: 지난주 대비 +8
+    - application [ref=f16e14]:
+      - generic [ref=f16e30]:
+        - generic [ref=f16e31]: 피부
+        - generic [ref=f16e33]: 운동
+        - generic [ref=f16e36]: 스트레스
+        - generic [ref=f16e39]: 영양
+        - generic [ref=f16e42]: 수면
+    - paragraph [ref=f16e46]: 수면 점수가 개선되고 있어요!꾸준히 유지하면 더 좋아질 거예요 😌
+  - navigation [ref=f16e47]:
+    - generic [ref=f16e48]:
+      - link "홈" [ref=f16e49] [cursor=pointer]:
+        - /url: /
+      - link "AI 분석" [ref=f16e52] [cursor=pointer]:
+        - /url: /analysis
+      - link "마이" [ref=f16e57] [cursor=pointer]:
+        - /url: /my

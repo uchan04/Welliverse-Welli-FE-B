@@ -1,0 +1,22 @@
+- generic [ref=f26e337]:
+  - generic [ref=f26e397]:
+    - heading "AI 건강 분석" [level=1] [ref=f26e398]
+    - generic [ref=f26e399]:
+      - paragraph [ref=f26e400]: 종합 점수
+      - paragraph [ref=f26e401]: 51 / 100
+    - application [ref=f26e405]:
+      - generic [ref=f26e425]:
+        - generic [ref=f26e426]: 피부
+        - generic [ref=f26e428]: 운동
+        - generic [ref=f26e431]: 스트레스
+        - generic [ref=f26e434]: 영양
+        - generic [ref=f26e437]: 수면
+    - paragraph [ref=f26e441]: 오늘 기록을 바탕으로 계산한 점수예요. 기록이 쌓일수록 더 정확해져요.
+  - navigation [ref=f26e383]:
+    - generic [ref=f26e384]:
+      - link "홈" [ref=f26e385] [cursor=pointer]:
+        - /url: /
+      - link "AI 분석" [active] [ref=f26e388] [cursor=pointer]:
+        - /url: /analysis
+      - link "마이" [ref=f26e393] [cursor=pointer]:
+        - /url: /my

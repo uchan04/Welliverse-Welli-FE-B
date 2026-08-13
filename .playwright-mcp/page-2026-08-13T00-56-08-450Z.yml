@@ -1,0 +1,48 @@
+- generic [ref=f26e178]:
+  - banner [ref=f26e179]:
+    - button "뒤로 가기" [ref=f26e180]
+    - heading "운동 기록" [level=1] [ref=f26e183]
+  - generic [ref=f26e185]:
+    - generic [ref=f26e186]: 8월 13일 · 오늘
+    - heading "오늘 어떤 운동을 했나요?" [level=1] [ref=f26e190]
+    - heading "운동 종류" [level=2] [ref=f26e191]
+    - generic [ref=f26e192]:
+      - button "🚶 걷기" [ref=f26e193]:
+        - generic [ref=f26e194]: 🚶
+        - text: 걷기
+      - button "🏃 달리기" [ref=f26e195]:
+        - generic [ref=f26e196]: 🏃
+        - text: 달리기
+      - button "🚴 자전거" [ref=f26e197]:
+        - generic [ref=f26e198]: 🚴
+        - text: 자전거
+      - button "🏋️ 웨이트" [ref=f26e199]:
+        - generic [ref=f26e200]: 🏋️
+        - text: 웨이트
+      - button "🧘 요가" [ref=f26e201]:
+        - generic [ref=f26e202]: 🧘
+        - text: 요가
+      - button "⋯ 기타" [ref=f26e203]:
+        - generic [ref=f26e204]: ⋯
+        - text: 기타
+    - heading "운동 시간" [level=2] [ref=f26e205]
+    - generic [ref=f26e206]:
+      - button [ref=f26e207]
+      - paragraph [ref=f26e209]: 45 분
+      - button [ref=f26e210]
+    - generic [ref=f26e213]:
+      - button "15분" [ref=f26e214]
+      - button "30분" [ref=f26e215]
+      - button "45분" [ref=f26e216]
+      - button "60분" [ref=f26e217]
+    - heading "운동 강도" [level=2] [ref=f26e218]
+    - generic [ref=f26e219]:
+      - button "낮음" [ref=f26e220]
+      - button "보통" [ref=f26e221]
+      - button "높음" [ref=f26e222]
+    - generic [ref=f26e223]:
+      - generic [ref=f26e224]: 🔥
+      - generic [ref=f26e225]:
+        - paragraph [ref=f26e226]: 예상 소모 칼로리
+        - paragraph [ref=f26e227]: 약 320 kcal
+    - button "저장 완료 ✓" [active] [ref=f26e229]
